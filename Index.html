@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NTA Technologies | Best Laboratory Equipment & Supplies Online</title>
+<style>
+:root{--acc:#0e7a5f;--acc2:#0a5c48;--ink:#111827;--mut:#6b7280;--line:#e5e7eb;--bg:#f6f7f9;--blue:#1273b8}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:'Segoe UI',system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg)}img{max-width:100%;display:block}a{text-decoration:none;color:inherit}ul{list-style:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font-weight:700;padding:12px 22px;border-radius:999px;font-size:14px;transition:.2s}
+.btn-a{background:var(--acc);color:#fff}.btn-a:hover{background:var(--acc2)}
+.btn-w{background:#fff;color:var(--acc);border:1.5px solid var(--acc)}.btn-w:hover{background:var(--acc);color:#fff}
+section{padding:56px 0}h2.t{font-size:26px;margin-bottom:6px}.sub{color:var(--mut);margin-bottom:28px;font-size:14px}
+/* header with search */
+.hd{background:#fff;position:sticky;top:0;z-index:800;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+.hd .wrap{display:flex;align-items:center;gap:18px;padding:14px 20px}
+.logo{height:48px}.logo-fb{display:none;font-weight:800;color:#0a2e52;font-size:19px}
+.search{flex:1;display:flex;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;overflow:hidden;max-width:560px}
+.search input{flex:1;border:0;background:none;padding:11px 18px;font-size:14px;outline:none}
+.search button{border:0;background:var(--acc);color:#fff;padding:0 20px;cursor:pointer;font-size:15px}
+/* chips nav */
+.chips{background:#fff;border-top:1px solid var(--line)}
+.chips .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 20px}
+.chip{white-space:nowrap;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13px;font-weight:600;cursor:pointer;transition:.2s}
+.chip:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+/* rounded hero carousel */
+.hero{padding:22px 0 0}
+.hbox{position:relative;border-radius:20px;overflow:hidden;height:420px}
+.slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .8s}
+.slide.on{opacity:1}.slide::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,44,34,.88),rgba(6,44,34,.35) 60%,transparent)}
+.slide .wrap{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center}
+.slide h1{color:#fff;font-size:36px;max-width:540px;margin-bottom:12px}
+.slide p{color:#e5efe9;max-width:480px;margin-bottom:22px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+#hD{position:absolute;bottom:16px;left:24px;display:flex;gap:7px;z-index:5}
+.dot{width:9px;height:9px;border-radius:50%;border:0;background:rgba(255,255,255,.5);cursor:pointer}.dot.on{background:#fff;width:24px;border-radius:5px}
+/* value props */
+.vp{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vpc{background:#fff;border-radius:16px;padding:26px;text-align:center;border:1px solid var(--line)}
+.vpc .em{font-size:30px;margin-bottom:10px}.vpc h3{font-size:16px;margin-bottom:6px}.vpc p{font-size:13px;color:var(--mut)}
+/* brands */
+.brands .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.bchip{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 20px;font-weight:700;color:var(--mut);font-size:13px}
+/* products */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pcard{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:.2s}
+.pcard:hover{box-shadow:0 12px 28px rgba(0,0,0,.08);transform:translateY(-3px)}
+.pcard img{height:200px;width:100%;object-fit:cover}
+.pb{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ptag{align-self:flex-start;font-size:10.5px;font-weight:700;letter-spacing:.5px;color:var(--acc);background:#e6f4ef;padding:4px 10px;border-radius:999px}
+.pb h3{font-size:15px;line-height:1.4}
+.price{font-size:13px;color:var(--mut)}.price b{color:var(--ink)}
+.pa{margin-top:auto;display:flex;gap:8px;align-items:center;padding-top:12px;border-top:1px solid var(--line)}
+.pa .btn{padding:9px 16px;font-size:13px}
+.ic{width:36px;height:36px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.ic svg{width:17px;height:17px;fill:#fff}.ic.wa{background:#25d366}.ic.cl{background:#0a2e52}
+/* insights */
+.igrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.icard{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:flex}
+.icard img{width:42%;object-fit:cover}
+.ib{padding:18px}.ib h3{font-size:15px;margin-bottom:6px}.ib p{font-size:13px;color:var(--mut)}
+footer{background:#0b1f18;color:#9fb8ad;font-size:13.5px;padding:46px 0 0}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:26px;padding-bottom:32px}
+footer h4{color:#fff;margin-bottom:12px}footer a{display:block;margin-bottom:8px}footer a:hover{color:#fff}
+.fbt{border-top:1px solid rgba(255,255,255,.1);padding:14px 0;text-align:center;font-size:12.5px}
+.fabs{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:900}
+.fab{width:52px;height:52px;border-radius:50%;border:0;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.22)}.fab svg{width:24px;height:24px;fill:#fff}
+.fab.wa{background:#25d366}.fab.cl{background:var(--blue)}.fab.ml{background:#0a2e52}.fab.qt{background:var(--acc)}
+.mb{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;z-index:1000;padding:14px}.mb.open{display:flex}
+.mdl{background:#fff;border-radius:20px;max-width:540px;width:100%;padding:28px;position:relative;max-height:92vh;overflow:auto}
+.mdl h3{margin-bottom:4px}.mdl p{color:var(--mut);font-size:13px;margin-bottom:16px}
+.mx{position:absolute;top:10px;right:14px;border:0;background:none;font-size:24px;cursor:pointer;color:var(--mut)}
+.fg2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fg2 .full{grid-column:1/-1}
+.fg2 input,.fg2 textarea{width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;font-size:13.5px;font-family:inherit;outline-color:var(--acc)}
+.fg2 .btn{width:100%;justify-content:center}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,80px);background:#0b1f18;color:#fff;padding:13px 24px;border-radius:12px;font-size:14px;opacity:0;transition:.4s;z-index:1100;max-width:90%;text-align:center}#toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr 1fr}.vp{grid-template-columns:1fr}.igrid{grid-template-columns:1fr}.fg{grid-template-columns:1fr 1fr}.search{display:none}}
+@media(max-width:600px){.pgrid,.fg{grid-template-columns:1fr}.slide h1{font-size:26px}.hbox{height:380px}.fabs{flex-direction:row;left:12px;right:12px;justify-content:space-between}}
+</style>
+</head>
+<body>
+<header class="hd"><div class="wrap">
+  <a href="#home"><img src="logo.png" class="logo" alt="NTA Technologies" onerror="this.style.display='none';document.getElementById('lf').style.display='block'"><span id="lf" class="logo-fb">NTA TECHNOLOGIES</span></a>
+  <form class="search" id="sf"><input placeholder="Search centrifuges, incubators, pipette tips…" id="si"><button type="submit">🔍</button></form>
+  <button class="btn btn-a" onclick="openQuote()">Get Quote</button>
+</div></header>
+<nav class="chips"><div class="wrap">
+  <a class="chip" href="#products">🌀 Centrifuges</a><a class="chip" href="#products">🌡️ Incubators & Ovens</a><a class="chip" href="#products">🔬 Analytical</a><a class="chip" href="#products">🧪 Liquid Handling</a><a class="chip" href="#products">🧫 Consumables</a><a class="chip" href="#products">🫧 Cleaning & Sterilisation</a><a class="chip" href="#brands">All Brands</a>
+</div></nav>
+
+<section class="hero" id="home" style="padding-top:22px">
+  <div class="wrap"><div class="hbox">
+    <div class="slide on" style="background-image:url('images/banner-1.jpg')"><div class="wrap"><h1>Best Laboratory Equipment & Supplies in India</h1><p>High-quality instruments and consumables sourced directly from trusted manufacturers — with instant online quotes.</p><div class="cta-row"><button class="btn btn-a" onclick="openQuote()">📝 Get Instant Quote</button><a class="btn btn-w" data-wa="">💬 WhatsApp Us</a></div></div></div>
+    <div class="slide" style="background-image:url('images/banner-2.jpg')"><div class="wrap"><h1>Huge Savings on Consumables & Liquid Handling</h1><p>Pipettes, tips and glassware at unbeatable quotation prices, delivered straight to your lab.</p><div class="cta-row"><button class="btn btn-a" onclick="openQuote()">📝 Get Instant Quote</button><a class="btn btn-w" data-wa="Lab Consumables">💬 WhatsApp Us</a></div></div></div>
+    <div class="slide" style="background-image:url('images/banner-3.jpg')"><div class="wrap"><h1>Indian Customer Service & Expert Support</h1><p>Friendly, expert support with instant online quotes — we respond within 24 hours.</p><div class="cta-row"><button class="btn btn-a" onclick="openQuote()">📝 Get Instant Quote</button><a class="btn btn-w" data-wa="">💬 WhatsApp Us</a></div></div></div>
+    <div id="hD"></div>
+  </div></div>
+</section>
+
+<section style="padding-top:10px"><div class="wrap"><div class="vp">
+  <div class="vpc"><div class="em">🏅</div><h3>50+ Trusted Brands</h3><p>High-quality lab equipment and consumables sourced directly from manufacturers.</p></div>
+  <div class="vpc"><div class="em">💸</div><h3>Huge Savings with Online Prices</h3><p>Shop premium scientific supplies online at unbeatable quotation prices.</p></div>
+  <div class="vpc"><div class="em">🎧</div><h3>Expert Support</h3><p>Get expert, friendly support from our Indian team and enjoy instant online quotes.</p></div>
+</div></div></section>
+
+<section id="brands" class="brands"><div class="wrap" style="flex-direction:column;align-items:center;display:flex"><h2 class="t" style="text-align:center">Explore by Brand</h2><p class="sub" style="text-align:center">Choose from our top picks</p>
+  <div class="wrap brands" style="padding:0"><span class="bchip">Thermo Fisher</span><span class="bchip">Eppendorf</span><span class="bchip">IKA</span><span class="bchip">Julabo</span><span class="bchip">Heidolph</span><span class="bchip">Duran</span><span class="bchip">+ 40 more</span></div>
+</div></section>
+
+<section id="products"><div class="wrap"><h2 class="t">Quick Shop — Featured Products</h2><p class="sub">No checkout needed — request a quote and we handle the rest.</p>
+<div class="pgrid">
+  <div class="pcard"><img src="images/product-1.jpg" alt=""><div class="pb"><span class="ptag">CENTRIFUGE</span><h3>Low-Speed Benchtop Centrifuge NTA-LC100</h3><div class="price">Price: <b>On Request</b> · In stock</div><div class="pa"><button class="btn btn-a" onclick="openQuote('Low-Speed Benchtop Centrifuge NTA-LC100')">Get Quote</button><a class="ic wa" data-wa="Low-Speed Benchtop Centrifuge NTA-LC100"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg></a><a class="ic cl" href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27 2.11-.45 12.84.7A2 2 0 0 1 22 16.92z"/></svg></a></div></div></div>
+  <div class="pcard"><img src="images/product-2.jpg" alt=""><div class="pb"><span class="ptag">CENTRIFUGE</span><h3>High-Speed Refrigerated Centrifuge NTA-HCR200</h3><div class="price">Price: <b>On Request</b> · In stock</div><div class="pa"><button class="btn btn-a" onclick="openQuote('High-Speed Refrigerated Centrifuge NTA-HCR200')">Get Quote</button><a class="ic wa" data-wa="High-Speed Refrigerated Centrifuge NTA-HCR200"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg></a><a class="ic cl" href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27 2.11-.45 12.84.7A2 2 0 0 1 22 16.92z"/></svg></a></div></div></div>
+  <div class="pcard"><img src="images/product-3.jpg" alt=""><div class="pb"><span class="ptag">CLEANING</span><h3>Digital Ultrasonic Cleaner NTA-UC300</h3><div class="price">Price: <b>On Request</b> · In stock</div><div class="pa"><button class="btn btn-a" onclick="openQuote('Digital Ultrasonic Cleaner NTA-UC300')">Get Quote</button><a class="ic wa" data-wa="Digital Ultrasonic Cleaner NTA-UC300"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg></a><a class="ic cl" href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27 2.11-.45 12.84.7A2 2 0 0 1 22 16.92z"/></svg></a></div></div></div>
+  <div class="pcard"><img src="images/product-4.jpg" alt=""><div class="pb"><span class="ptag">INCUBATOR</span><h3>CO₂ Laboratory Incubator NTA-IN400</h3><div class="price">Price: <b>On Request</b> · In stock</div><div class="pa"><button class="btn btn-a" onclick="openQuote('CO2 Laboratory Incubator NTA-IN400')">Get Quote</button><a class="ic wa" data-wa="CO2 Laboratory Incubator NTA-IN400"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg></a><a class="ic cl" href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27 2.11-.45 12.84.7A2 2 0 0 1 22 16.92z"/></svg></a></div></div></div>
+  <div class="pcard"><img src="images/product-5.jpg" alt=""><div class="pb"><span class="ptag">LIQUID HANDLING</span><h3>Low-Retention Pipette Tips (Rack Pack)</h3><div class="price">Price: <b>On Request</b> · In stock</div><div class="pa"><button class="btn btn-a" onclick="openQuote('Low-Retention Pipette Tips')">Get Quote</button><a class="ic wa" data-wa="Low-Retention Pipette Tips"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg></a><a class="ic cl" href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27 2.11-.45 12.84.7A2 2 0 0 1 22 16.92z"/></svg></a></div></div></div>
+  <div class="pcard"><img src="images/product-6.jpg" alt=""><div class="pb"><span class="ptag">ANALYTICAL</span><h3>Portable pH Meter NTA-PH600</h3><div class="price">Price: <b>On Request</b> · In stock</div><div class="pa"><button class="btn btn-a" onclick="openQuote('Portable pH Meter NTA-PH600')">Get Quote</button><a class="ic wa" data-wa="Portable pH Meter NTA-PH600"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg></a><a class="ic cl" href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27 2.11-.45 12.84.7A2 2 0 0 1 22 16.92z"/></svg></a></div></div></div>
+</div></div></section>
+
+<section><div class="wrap"><h2 class="t">Lab Insights & Guides</h2><p class="sub">Free tools and guides for your laboratory</p>
+<div class="igrid">
+  <div class="icard"><img src="images/banner-2.jpg" alt=""><div class="ib"><h3>Molarity & Dilution Calculator</h3><p>Free online calculator covering C1V1=C2V2 dilution, molarity from mass and serial dilution tables.</p></div></div>
+  <div class="icard"><img src="images/banner-3.jpg" alt=""><div class="ib"><h3>How to Calibrate Pipettes to ISO 8655</h3><p>Gravimetric testing, environmental control and correct tip selection — explained simply.</p></div></div>
+</div></div></section>
+
+<footer id="contact"><div class="wrap fg">
+  <div><h4>NTA Technologies</h4><p>Your online store for high quality laboratory equipment and consumables sourced directly from the world's best scientific brands.</p></div>
+  <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#brands">Brands</a><a href="#products">Products</a></div>
+  <div><h4>Categories</h4><a href="#products">Centrifuges</a><a href="#products">Incubators</a><a href="#products">Consumables</a></div>
+  <div><h4>Contact</h4><a href="tel:+919876543210">📞 +91 98765 43210</a><a href="mailto:sales@ntatechnologies.in">✉️ sales@ntatechnologies.in</a><p>📍 Mumbai, India</p></div>
+</div><div class="fbt">© 2026 NTA Technologies. All rights reserved.</div></footer>
+
+<div class="fabs">
+  <a class="fab wa" data-wa=""><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg></a>
+  <a class="fab cl" href="tel:+919876543210"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27 1.27 2.11-.45 12.84.7A2 2 0 0 1 22 16.92z"/></svg></a>
+  <a class="fab ml" href="mailto:sales@ntatechnologies.in?subject=Quotation%20Request"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6" fill="none" stroke="#fff" stroke-width="2"/></svg></a>
+  <button class="fab qt" onclick="openQuote()"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8" fill="none" stroke="#fff" stroke-width="2"/><line x1="8" y1="13" x2="16" y2="13" stroke="#fff" stroke-width="2"/><line x1="8" y1="17" x2="16" y2="17" stroke="#fff" stroke-width="2"/></svg></button>
+</div>
+
+<div class="mb" id="qm" onclick="if(event.target===this)closeQuote()"><div class="mdl"><button class="mx" onclick="closeQuote()">×</button><h3>Request a Quotation</h3><p>Fill in your details — our team responds within 24 hours.</p>
+<form class="fg2" id="qf"><input required placeholder="Your Name *" id="qName"><input placeholder="Company / Lab" id="qCo"><input required type="email" placeholder="Email *" id="qEm"><input required type="tel" placeholder="Phone / WhatsApp *" id="qPh"><input class="full" placeholder="Product of Interest" id="qPr"><textarea class="full" placeholder="Quantity / Specifications" id="qMs"></textarea><button class="btn btn-a full" type="submit">Submit Quote Request →</button></form></div></div>
+<div id="toast"></div>
+
+<script>
+const WA='919876543210';
+document.querySelectorAll('[data-wa]').forEach(a=>{const p=a.getAttribute('data-wa');a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(p?'Hi NTA Technologies! I am interested in the '+p+'. Please share a quotation.':'Hi NTA Technologies! I would like to discuss my laboratory equipment requirement.');a.target='_blank';});
+const S=document.querySelectorAll('.slide'),D=document.getElementById('hD');let c=0,t;
+if(S.length){S.forEach((_,i)=>{const b=document.createElement('button');b.className='dot'+(i?'':' on');b.onclick=()=>{go(i);rs();};D.appendChild(b);});
+function go(n){S[c].classList.remove('on');D.children[c].classList.remove('on');c=(n+S.length)%S.length;S[c].classList.add('on');D.children[c].classList.add('on');}
+function rs(){clearInterval(t);t=setInterval(()=>go(c+1),5000);}rs();}
+document.getElementById('sf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('products').scrollIntoView({behavior:'smooth'});toast('🔎 Showing featured matches for "'+document.getElementById('si').value+'" (full search in production)');});
+function openQuote(p){if(p)document.getElementById('qPr').value=p;document.getElementById('qm').classList.add('open');document.body.style.overflow='hidden';}
+function closeQuote(){document.getElementById('qm').classList.remove('open');document.body.style.overflow='';}
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();closeQuote();toast('✅ Thank you! Your quote request has been received. Our team will contact you within 24 hours.');e.target.reset();});
+function toast(m){const x=document.getElementById('toast');x.textContent=m;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),4500);}
+</script>
+</body>
+</html>
